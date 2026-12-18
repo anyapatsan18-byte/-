@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" shape-rendering="crispEdges">
+  <rect width="64" height="64" fill="#1b1d21"/>
+  <!-- Soft amber courtyard glow -->
+  <rect x="4" y="4" width="56" height="56" fill="#232833"/>
+  <rect x="4" y="46" width="56" height="14" fill="#363a42"/>
+  <!-- Rusty VAZ-2106 mini silhouette accent -->
+  <rect x="10" y="38" width="44" height="10" fill="#8f3a28"/>
+  <rect x="18" y="30" width="26" height="9" fill="#a44a34"/>
+  <rect x="20" y="32" width="9" height="6" fill="#5d7c8d"/>
+  <rect x="32" y="32" width="9" height="6" fill="#5d7c8d"/>
+  <rect x="10" y="42" width="44" height="2" fill="#d9dfe3"/>
+  <rect x="14" y="46" width="8" height="6" fill="#111317"/>
+  <rect x="42" y="46" width="8" height="6" fill="#111317"/>
+  <rect x="16" y="48" width="4" height="3" fill="#9aa1aa"/>
+  <rect x="44" y="48" width="4" height="3" fill="#9aa1aa"/>
+  <!-- Headlights -->
+  <rect x="52" y="39" width="3" height="4" fill="#ffe066"/>
+  <!-- Detergent packet badge on top -->
+  <rect x="23" y="10" width="18" height="17" fill="#11161f"/>
+  <rect x="25" y="12" width="14" height="13" fill="#f2f7fc"/>
+  <rect x="25" y="12" width="14" height="5" fill="#2591d4"/>
+  <rect x="27" y="19" width="10" height="4" fill="#f28c28"/>
+  <!-- Classic 3 white stripes bar -->
+  <rect x="8" y="8" width="3" height="14" fill="#f5f6f8"/>
+  <rect x="13" y="8" width="3" height="14" fill="#f5f6f8"/>
+  <rect x="18" y="8" width="3" height="14" fill="#f5f6f8"/>
+</svg>
